@@ -1,6 +1,6 @@
 📌 Project Title
 
-Event Calendar with Reminder System (CLI Based)
+Event Calendar with Reminder System 
 
 🔹 Project Description
 
@@ -19,21 +19,24 @@ File Handling (Binary Files – fwrite(), fread())
 Makefile (GNU Make)
 
 
-🔹 Key Features
 
-Add events with unique Event ID validation
+✨ Features
 
-Display monthly calendar for any month/year
+➕ Add new events with unique Event ID
 
-Search events by date or title
+📆 Display monthly calendar
 
-Delete events by ID
+🔍 Search events by date
 
-Upcoming event reminder functionality
+❌ Delete events
 
-File-based data persistence (events.dat)
+💾 Save events to binary file
 
-Sync data from file on application startup
+🔄 Sync events from file on startup
+
+⏰ Upcoming event reminders
+
+📂 Persistent storage using events.dat
 
 
 🔹 Technical Implementation
@@ -70,4 +73,11 @@ Developed file handling for data persistence
 
 Ensured duplicate Event ID prevention
 
-Built complete CLI-based user interface
+📁 Project Structure
+event_calendar/
+│── main.c
+│── event.c
+│── event.h
+│── makefile
+│── readme.txt
+│── events.dat (generated after execution)
